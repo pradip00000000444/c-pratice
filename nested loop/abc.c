@@ -7,7 +7,7 @@ int main(){
     printf("positive");
   }
   else{
-    printf("negative");
+    printf("negative number");
   }
   return 0;
 } 
