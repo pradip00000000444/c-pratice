@@ -1,12 +1,12 @@
 #include <stdio.h>
-int factorial(int n);
+int fact(int n);
 int main(){
-  printf("%d",factorial(5));
-  return 0;
+  printf("factorial of number is :%d",fact(5));
+  return 1;
 }
-int factorial(int n){
+int fact(int n){
 if (n==1){
   return 1;
 }
-  return n*factorial(n-1);
+  return n*fact(n-1);
 }
